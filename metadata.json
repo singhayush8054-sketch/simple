@@ -1,0 +1,6 @@
+{
+  "name": "Wedding Planner by Ayush Singh",
+  "description": "Enhanced editorial storefront and live interactive preview for the browser-based Wedding Planner workbook: checklist, budget tracker, guest list, vendor tracker, and day-of timeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
